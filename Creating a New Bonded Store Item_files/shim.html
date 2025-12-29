@@ -1,0 +1,1385 @@
+<!DOCTYPE html>
+<!-- saved from url=(0132)blob:https://5mlwcakbzaejq7mzntkgobrz4k7fac8gztqzzgrk4oncdqx5zp-h842232647.scf.usercontent.goog/7a950fe9-7f1b-4d77-916b-f428aea3d7fb -->
+<html lang="th"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"><script>(function(firebaseConfig, initialAuthToken, appId) {
+        window.__firebase_config = firebaseConfig;
+        window.__initial_auth_token = initialAuthToken;
+        window.__app_id = appId;
+            })("\n{\n  \"apiKey\": \"AIzaSyCqyCcs2R2e7AegGjvFAwG98wlamtbHvZY\",\n  \"authDomain\": \"bard-frontend.firebaseapp.com\",\n  \"projectId\": \"bard-frontend\",\n  \"storageBucket\": \"bard-frontend.firebasestorage.app\",\n  \"messagingSenderId\": \"175205271074\",\n  \"appId\": \"1:175205271074:web:2b7bd4d34d33bf38e6ec7b\"\n}\n","eyJhbGciOiJSUzI1NiIsImtpZCI6ImQ4ZWQ3YTU3YzkyMTgwYzk0YjI2MzE3ZjMzYjY5MWE4MWRlNzYzNTEiLCJ0eXAiOiJKV1QifQ.eyJzdWIiOiJmaXJlYmFzZS1hZG1pbnNkay1mYnN2Y0BiYXJkLWZyb250ZW5kLmlhbS5nc2VydmljZWFjY291bnQuY29tIiwiYXVkIjoiaHR0cHM6Ly9pZGVudGl0eXRvb2xraXQuZ29vZ2xlYXBpcy5jb20vZ29vZ2xlLmlkZW50aXR5LmlkZW50aXR5dG9vbGtpdC52MS5JZGVudGl0eVRvb2xraXQiLCJ1aWQiOiIwMjU0OTc0OTQ3MjM3Nzk1NTcwNiIsImlzcyI6ImZpcmViYXNlLWFkbWluc2RrLWZic3ZjQGJhcmQtZnJvbnRlbmQuaWFtLmdzZXJ2aWNlYWNjb3VudC5jb20iLCJjbGFpbXMiOnsiYXBwSWQiOiI0ZTVjM2ZhYWViZDUtaW5kZXguaHRtbC00ODMifSwiZXhwIjoxNzY1ODY3MzI5LCJpYXQiOjE3NjU4NjM3MjksImFsZyI6IlJTMjU2In0.wvazHRkED47m7-a1RbIV2032NcVYBSALTJ8a5VfgnllLzngb9SxrbZekRmZ6MwYwEZOpzAVxddeNaXpF-8BTuQMDToTcdllOOqt6GvJbskZki5tj9iOkKKQmGzgyHqOLD8UsdFhZdZOKh_9j47zzOW62mhnFsKoib_ueH3b4le0fD1YDut_zO3J8J5Pnj8dxWK5pCL6YyT6gsrX_Gtd5_Y5Mo4oZaS0hDszGfZhDCpDWAXLGaDpEInTY3qvU-KnlAWPaOfgsCdD-dbnJpXYN0we8JZGnXZ6v0EtbMmhMvpJ3dZyyOyyqm0wGqlx2EsLKv1Q9cK2BboNpqRCTVVAjUw","4e5c3faaebd5-index.html-483")</script><script>'use strict';var h=typeof Object.defineProperties=="function"?Object.defineProperty:function(a,b,d){if(a==Array.prototype||a==Object.prototype)return a;a[b]=d.value;return a};function l(a){a=["object"==typeof globalThis&&globalThis,a,"object"==typeof window&&window,"object"==typeof self&&self,"object"==typeof global&&global];for(var b=0;b<a.length;++b){var d=a[b];if(d&&d.Math==Math)return d}throw Error("Cannot find global object");}var n=l(this);
+function p(a,b){if(b)a:{var d=n;a=a.split(".");for(var c=0;c<a.length-1;c++){var e=a[c];if(!(e in d))break a;d=d[e]}a=a[a.length-1];c=d[a];b=b(c);b!=c&&b!=null&&h(d,a,{configurable:!0,writable:!0,value:b})}}function r(a){function b(c){return a.next(c)}function d(c){return a.throw(c)}return new Promise(function(c,e){function f(g){g.done?c(g.value):Promise.resolve(g.value).then(b,d).then(f,e)}f(a.next())})}function t(a){return r(a())}
+p("Object.values",function(a){return a?a:function(b){var d=[],c;for(c in b)Object.prototype.hasOwnProperty.call(b,c)&&d.push(b[c]);return d}});p("Array.prototype.includes",function(a){return a?a:function(b,d){var c=this;c instanceof String&&(c=String(c));var e=c.length;d=d||0;for(d<0&&(d=Math.max(d+e,0));d<e;d++){var f=c[d];if(f===b||Object.is(f,b))return!0}return!1}});/*
+
+ MIT License
+
+ Copyright (c) 2017-2023 W.Y.
+
+ Permission is hereby granted, free of charge, to any person obtaining a copy
+ of this software and associated documentation files (the "Software"), to deal
+ in the Software without restriction, including without limitation the rights
+ to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+ copies of the Software, and to permit persons to whom the Software is
+ furnished to do so, subject to the following conditions:
+
+ The above copyright notice and this permission notice shall be included in
+ all copies or substantial portions of the Software.
+
+ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+ IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+ FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+ SOFTWARE.
+
+*/
+function u(a,b){const d=a.style;b.backgroundColor&&(d.backgroundColor=b.backgroundColor);b.width&&(d.width=`${b.width}px`);b.height&&(d.height=`${b.height}px`);const c=b.style;c!=null&&Object.keys(c).forEach(e=>{d[e]=c[e]})};var v=(()=>{let a=0;return()=>{a+=1;return`u${`0000${(Math.random()*1679616<<0).toString(36)}`.slice(-4)}${a}`}})();function w(a){const b=[];for(let d=0,c=a.length;d<c;d++)b.push(a[d]);return b}let x=null;function y(a={}){return x?x:a.l?x=a.l:x=w(window.getComputedStyle(document.documentElement))}function z(a,b){return(a=(a.ownerDocument.defaultView||window).getComputedStyle(a).getPropertyValue(b))?parseFloat(a.replace("px","")):0}
+function A(a,b={}){var d;if(!(d=b.width)){d=z(a,"border-left-width");var c=z(a,"border-right-width");d=a.clientWidth+d+c}(b=b.height)||(b=z(a,"border-top-width"),c=z(a,"border-bottom-width"),b=a.clientHeight+b+c);return{width:d,height:b}}function B(a){return new Promise((b,d)=>{const c=new Image;c.onload=()=>{c.decode().then(()=>{requestAnimationFrame(()=>b(c))})};c.onerror=d;c.crossOrigin="anonymous";c.decoding="async";c.src=a})}
+function C(a){return t(function*(){return Promise.resolve().then(()=>(new XMLSerializer).serializeToString(a)).then(encodeURIComponent).then(b=>`data:image/svg+xml;charset=utf-8,${b}`)})}
+function D(a,b,d){return t(function*(){const c=document.createElementNS("http://www.w3.org/2000/svg","svg"),e=document.createElementNS("http://www.w3.org/2000/svg","foreignObject");c.setAttribute("width",`${b}`);c.setAttribute("height",`${d}`);c.setAttribute("viewBox",`0 0 ${b} ${d}`);e.setAttribute("width","100%");e.setAttribute("height","100%");e.setAttribute("x","0");e.setAttribute("y","0");e.setAttribute("externalResourcesRequired","true");c.appendChild(e);e.appendChild(a);return C(c)})}
+var E=(a,b)=>{if(a instanceof b)return!0;a=Object.getPrototypeOf(a);return a===null?!1:a.constructor.name===b.name||E(a,b)};function F(a,b){return y(b).map(d=>{const c=a.getPropertyValue(d),e=a.getPropertyPriority(d);return`${d}: ${c}${e?" !important":""};`}).join(" ")}
+function G(a,b,d,c){a=window.getComputedStyle(a,d);var e=a.getPropertyValue("content");if(e!==""&&e!=="none"){var f=v();try{b.className=`${b.className} ${f}`}catch(k){return}e=document.createElement("style");var g=e.appendChild;d=`.${f}:${d}`;a.cssText?(c=a.getPropertyValue("content"),c=`${a.cssText} content: '${c.replace(/'|"/g,"")}';`):c=F(a,c);g.call(e,document.createTextNode(`${d}{${c}}`));b.appendChild(e)}};function H(a){return a.search(/^(data:)/)!==-1}function I(a,b,d){return t(function*(){const c=yield fetch(a,b);if(c.status===404)throw Error(`Resource "${c.url}" not found`);const e=yield c.blob();return new Promise((f,g)=>{const k=new FileReader;k.onerror=g;k.onloadend=()=>{try{f(d({o:c,result:k.result}))}catch(m){g(m)}};k.readAsDataURL(e)})})}const J={};function K(a,b,d){let c=a.replace(/\?.*/,"");d&&(c=a);/ttf|otf|eot|woff2?/i.test(c)&&(c=c.replace(/.*\//,""));return b?`[${b}]${c}`:c}
+function L(a,b,d){return t(function*(){const c=K(a,b,d.C);if(J[c]!=null)return J[c];d.u&&(a+=(/\?/.test(a)?"&":"?")+(new Date).getTime());let e;try{const f=yield I(a,d.i,({o:g,result:k})=>{b||(b=g.headers.get("Content-Type")||"");return k.split(/,/)[1]});e=`data:${b};base64,${f}`}catch(f){e=d.B||""}return J[c]=e})};const M={P:"application/font-woff",R:"application/font-woff",N:"application/font-truetype",v:"application/vnd.ms-fontobject",H:"image/png",F:"image/jpeg",D:"image/jpeg",A:"image/gif",M:"image/tiff",L:"image/svg+xml",O:"image/webp"};function N(a){return(a=/\.([^./]*?)$/g.exec(a))?a[1]:""};function O(a){return t(function*(){const b=a.toDataURL();return b==="data:,"?a.cloneNode(!1):B(b)})}function aa(a,b){return t(function*(){if(a.currentSrc){var d=document.createElement("canvas");const c=d.getContext("2d");d.width=a.clientWidth;d.height=a.clientHeight;c==null||c.drawImage(a,0,0,d.width,d.height);d=d.toDataURL();return B(d)}d=a.poster;d=yield L(d,M[N(d).toLowerCase()]||"",b);return B(d)})}
+function ba(a,b){return t(function*(){try{let d;if(a==null?0:(d=a.contentDocument)==null?0:d.body)return yield P(a.contentDocument.body,b,!0)}catch(d){}return a.cloneNode(!1)})}function ca(a,b){return t(function*(){return E(a,HTMLCanvasElement)?O(a):E(a,HTMLVideoElement)?aa(a,b):E(a,HTMLIFrameElement)?ba(a,b):a.cloneNode(a.tagName!=null&&a.tagName.toUpperCase()==="SVG")})}
+function da(a,b,d){return t(function*(){if(b.tagName!=null&&b.tagName.toUpperCase()==="SVG")return b;let c=[];if(a.tagName!=null&&a.tagName.toUpperCase()==="SLOT"&&a.assignedNodes)c=w(a.assignedNodes());else{let e;if(E(a,HTMLIFrameElement)&&((e=a.contentDocument)==null?0:e.body))c=w(a.contentDocument.body.childNodes);else{let f;c=w(((f=a.shadowRoot)!=null?f:a).childNodes)}}if(c.length===0||E(a,HTMLVideoElement))return b;yield c.reduce((e,f)=>e.then(()=>P(f,d)).then(g=>{g&&b.appendChild(g)}),Promise.resolve());
+return b})}function ea(a,b,d){const c=b.style;if(c){var e=window.getComputedStyle(a);e.cssText?(c.cssText=e.cssText,c.transformOrigin=e.transformOrigin):y(d).forEach(f=>{let g=e.getPropertyValue(f);f==="font-size"&&g.endsWith("px")&&(g=`${Math.floor(parseFloat(g.substring(0,g.length-2)))-.1}px`);E(a,HTMLIFrameElement)&&f==="display"&&g==="inline"&&(g="block");f==="d"&&b.getAttribute("d")&&(g=`path(${b.getAttribute("d")})`);c.setProperty(f,g,e.getPropertyPriority(f))})}}
+function fa(a,b){E(a,HTMLSelectElement)&&(b=Array.from(b.children).find(d=>a.value===d.getAttribute("value")))&&b.setAttribute("selected","")}
+function ha(a,b){return t(function*(){var d=a.querySelectorAll?a.querySelectorAll("use"):[];if(d.length===0)return a;var c={};for(var e=0;e<d.length;e++){var f=d[e].getAttribute("xlink:href");if(f){const g=document.querySelector(f);a.querySelector(f)||!g||c[f]||(c[f]=yield P(g,b,!0))}}d=Object.values(c);if(d.length){c=document.createElementNS("http://www.w3.org/1999/xhtml","svg");c.setAttribute("xmlns","http://www.w3.org/1999/xhtml");c.style.position="absolute";c.style.width="0";c.style.height="0";
+c.style.overflow="hidden";c.style.display="none";e=document.createElementNS("http://www.w3.org/1999/xhtml","defs");c.appendChild(e);for(f=0;f<d.length;f++)e.appendChild(d[f]);a.appendChild(c)}return a})}
+function P(a,b,d){return t(function*(){return d||!b.filter||b.filter(a)?Promise.resolve(a).then(c=>ca(c,b)).then(c=>da(a,c,b)).then(c=>{E(c,Element)&&(ea(a,c,b),G(a,c,":before",b),G(a,c,":after",b),E(a,HTMLTextAreaElement)&&(c.textContent=a.value),E(a,HTMLInputElement)&&c.setAttribute("value",a.value),fa(a,c));return c}).then(c=>ha(c,b)):null})};const Q=/url\((['"]?)([^'"]+?)\1\)/g,ia=/url\([^)]+\)\s*format\((["']?)([^"']+)\1\)/g,ja=/src:\s*(?:url\([^)]+\)\s*format\([^)]+\)[,;]\s*)+/g;function ka(a){const b=[];a.replace(Q,(d,c,e)=>{b.push(e);return d});return b.filter(d=>!H(d))}
+function la(a,b,d,c){return t(function*(){try{const e=d?(new URL(b,d||void 0)).toString():b;let f;f=yield L(e,M[N(b).toLowerCase()]||"",c);return a.replace(new RegExp(`(url\\(['"]?)(${b.replace(/([.*+?^${}()|\[\]\/\\])/g,"\\$1")})(['"]?\\))`,"g"),`$1${f}$3`)}catch(e){}return a})}function ma(a,{I:b}){return b?a.replace(ja,d=>{for(;;){const [c,,e]=ia.exec(d)||[],f=c,g=e;if(!g)return"";if(g===b)return`src: ${f};`}}):a}
+function R(a,b,d){return t(function*(){if(a.search(Q)===-1)return a;const c=ma(a,d);return ka(c).reduce((e,f)=>e.then(g=>la(g,f,b,d)),Promise.resolve(c))})};function S(a,b,d){return t(function*(){var c;const e=(c=b.style)==null?void 0:c.getPropertyValue(a);return e?(c=yield R(e,null,d),b.style.setProperty(a,c,b.style.getPropertyPriority(a)),!0):!1})}function na(a,b){return t(function*(){(yield S("background",a,b))||(yield S("background-image",a,b));(yield S("mask",a,b))||(yield S("-webkit-mask",a,b))||(yield S("mask-image",a,b))||(yield S("-webkit-mask-image",a,b))})}
+function oa(a,b){return t(function*(){const d=E(a,HTMLImageElement);if(d&&!H(a.src)||E(a,SVGImageElement)&&!H(a.href.baseVal)){var c=d?a.src:a.href.baseVal,e=yield L(c,M[N(c).toLowerCase()]||"",b);yield new Promise((f,g)=>{a.onload=f;a.onerror=b.m?(...k)=>{try{f(b.m(...k))}catch(m){g(m)}}:g;a.decode&&(a.decode=f);a.loading==="lazy"&&(a.loading="eager");d?(a.srcset="",a.src=e):a.href.baseVal=e})}})}
+function pa(a,b){return t(function*(){const d=w(a.childNodes).map(c=>T(c,b));yield Promise.all(d).then(()=>a)})}function T(a,b){return t(function*(){E(a,Element)&&(yield na(a,b),yield oa(a,b),yield pa(a,b))})};const U={};function V(a){return t(function*(){var b=U[a];if(b!=null)return b;b=yield(yield fetch(a)).text();b={url:a,cssText:b};return U[a]=b})}function W(a,b){return t(function*(){let d=a.cssText;const c=/url\(["']?([^"')]+)["']?\)/g,e=(d.match(/url\([^)]+\)/g)||[]).map(f=>t(function*(){let g=f.replace(c,"$1");g.startsWith("https://")||(g=(new URL(g,a.url)).href);return I(g,b.i,({result:k})=>{d=d.replace(f,`url(${k})`);return[f,k]})}));return Promise.all(e).then(()=>d)})}
+function X(a){if(a==null)return[];const b=[];a=a.replace(/(\/\*[\s\S]*?\*\/)/gi,"");for(var d=RegExp("((@.*?keyframes [\\s\\S]*?){([\\s\\S]*?}\\s*?)})","gi");;){var c=d.exec(a);if(c===null)break;b.push(c[0])}a=a.replace(d,"");d=/@import[\s\S]*?url\([^)]*\)[\s\S]*?;/gi;for(c=RegExp("((\\s*?(?:\\/\\*[\\s\\S]*?\\*\\/)?\\s*?@media[\\s\\S]*?){([\\s\\S]*?)}\\s*?})|(([\\s\\S]*?){([\\s\\S]*?)})","gi");;){let e=d.exec(a);if(e===null)if(e=c.exec(a),e===null)break;else d.lastIndex=c.lastIndex;else c.lastIndex=
+d.lastIndex;b.push(e[0])}return b}
+function qa(a,b){return t(function*(){const d=[],c=[];a.forEach(e=>{if("cssRules"in e)try{w(e.cssRules||[]).forEach((f,g)=>{if(f.type===CSSRule.IMPORT_RULE){let k=g+1;f=V(f.href).then(m=>W(m,b)).then(m=>X(m).forEach(q=>{try{e.insertRule(q,q.startsWith("@import")?k+=1:e.cssRules.length)}catch(Da){}})).catch(()=>{});c.push(f)}})}catch(f){const g=a.find(k=>k.href==null)||document.styleSheets[0];e.href!=null&&c.push(V(e.href).then(k=>W(k,b)).then(k=>X(k).forEach(m=>{g.insertRule(m,g.cssRules.length)})).catch(()=>
+{}))}});return Promise.all(c).then(()=>{a.forEach(e=>{if("cssRules"in e)try{w(e.cssRules||[]).forEach(f=>{d.push(f)})}catch(f){}});return d})})}function ra(a){return a.filter(b=>b.type===CSSRule.FONT_FACE_RULE).filter(b=>b.style.getPropertyValue("src").search(Q)!==-1)}function sa(a,b){return t(function*(){if(a.ownerDocument==null)throw Error("Provided element is not within a Document");var d=w(a.ownerDocument.styleSheets);d=yield qa(d,b);return ra(d)})}
+function ta(a){function b(c){(c.style.fontFamily||getComputedStyle(c).fontFamily).split(",").forEach(e=>{d.add(e.trim().replace(/["']/g,""))});Array.from(c.children).forEach(e=>{e instanceof HTMLElement&&b(e)})}const d=new Set;b(a);return d}function ua(a,b){return t(function*(){const d=yield sa(a,b),c=ta(a);return(yield Promise.all(d.filter(e=>c.has(e.style.fontFamily.trim().replace(/["']/g,""))).map(e=>R(e.cssText,e.parentStyleSheet?e.parentStyleSheet.href:null,b)))).join("\n")})}
+function va(a,b){return t(function*(){const d=b.j!=null?b.j:b.K?null:yield ua(a,b);if(d){const c=document.createElement("style");c.appendChild(document.createTextNode(d));a.firstChild?a.insertBefore(c,a.firstChild):a.appendChild(c)}})};function wa(a,b={}){return t(function*(){const {width:d,height:c}=A(a,b),e=yield P(a,b,!0);yield va(e,b);yield T(e,b);u(e,b);return yield D(e,d,c)})}
+function xa(a,b={}){return t(function*(){const {width:d,height:c}=A(a,b);var e=yield wa(a,b);e=yield B(e);const f=document.createElement("canvas"),g=f.getContext("2d"),k=b.G||window.devicePixelRatio||1,m=b.h||d,q=b.g||c;f.width=m*k;f.height=q*k;!b.J&&(f.width>16384||f.height>16384)&&(f.width>16384&&f.height>16384?f.width>f.height?(f.height*=16384/f.width,f.width=16384):(f.width*=16384/f.height,f.height=16384):f.width>16384?(f.height*=16384/f.width,f.width=16384):(f.width*=16384/f.height,f.height=
+16384));f.style.width=`${m}`;f.style.height=`${q}`;b.backgroundColor&&(g.fillStyle=b.backgroundColor,g.fillRect(0,0,f.width,f.height));g.drawImage(e,0,0,f.width,f.height);return f})}function ya(a,b={}){return t(function*(){return(yield xa(a,b)).toDataURL()})};const za=["gemini.google.com","corp.google.com","proxy.googlers.com"];function Y(){return document.body.querySelectorAll('[class*="animate"]').length>0}function Z(a){return t(function*(){try{return yield ya(a,{h:a.offsetWidth,g:a.offsetHeight})}catch(d){var b=a.offsetHeight;const c=document.createElement("canvas");c.width=a.offsetWidth;c.height=b;return c.toDataURL("image/png")}})}
+function Aa(){return t(function*(){const a=document.body.offsetWidth,b=document.body.offsetHeight,d=document.body.cloneNode(!0);d.querySelectorAll('[class*="animate"]').forEach(c=>{c.classList.remove(...Array.from(c.classList).filter(e=>e.startsWith("animate")))});d.style.width=`${a}px`;d.style.height=`${b}px`;return d})}
+function Ba(a){return t(function*(){let b=document.body;if(Y()){var d=yield Aa();b=d;document.body.appendChild(d)}d=yield Z(b);Y()&&document.body.removeChild(b);window.parent.postMessage({type:"SEND_SCREENSHOT",image:d,topOffset:document.documentElement.scrollTop},a.origin)})}function Ca(a){return t(function*(){const b={type:"SEND_SCREENSHOT_FOR_DATA_VISUALIZATION",image:yield Z(document.body),topOffset:0};window.parent.postMessage(b,a.origin)})}
+window.addEventListener("message",a=>t(function*(){if(za.some(d=>a.origin.includes(d))){var b=a.data;b&&(b.type==="MAKE_SCREENSHOT"&&(yield Ba(a)),b.type==="MAKE_SCREENSHOT_FOR_DATA_VISUALIZATION"&&(yield Ca(a)))}}));
+</script><script>(function() {
+  // Ensure this script is executed only once
+  if (window.firebaseAuthBridgeScriptLoaded) {
+    return;
+  }
+  window.firebaseAuthBridgeScriptLoaded = true;
+
+  let nextTokenPromiseId = 0;
+
+  // Stores { resolve, reject } for ongoing token requests
+  const pendingTokenPromises = {};
+
+  // Listen for messages from the Host Application
+  window.addEventListener('message', function(event) {
+
+    const messageData = event.data;
+
+  if (messageData && messageData.type === 'RESOLVE_NEW_FIREBASE_TOKEN') {
+      const { success, token, error, promiseId } = messageData ?? {};
+      if (pendingTokenPromises[promiseId]) {
+        if (success) {
+          pendingTokenPromises[promiseId].resolve(token);
+        } else {
+          pendingTokenPromises[promiseId].reject(new Error(error || 'Token refresh failed from host.'));
+        }
+        delete pendingTokenPromises[promiseId];
+      }
+    }
+  });
+
+  // Expose a function for the Generated App to request a new Firebase token
+  window.requestNewFirebaseToken = function() {
+    const currentPromiseId = nextTokenPromiseId++;
+    const promise = new Promise((resolve, reject) => {
+      pendingTokenPromises[currentPromiseId] = { resolve, reject };
+    });
+    if (window.parent && window.parent !== window) {
+      window.parent.postMessage({
+        type: 'REQUEST_NEW_FIREBASE_TOKEN',
+        promiseId: currentPromiseId
+      }, '*');
+    } else {
+      pendingTokenPromises[currentPromiseId].reject(new Error('No parent window to request token from.'));
+      delete pendingTokenPromises[currentPromiseId];
+    }
+    return promise;
+  };
+})();</script><script>
+let realOriginalGetUserMedia = null;
+if (navigator.mediaDevices && navigator.mediaDevices.getUserMedia) {
+  realOriginalGetUserMedia = navigator.mediaDevices.getUserMedia.bind(navigator.mediaDevices);
+}
+
+(function() {
+  if (navigator.mediaDevices && navigator.mediaDevices.__proto__) {
+    try {
+      Object.defineProperty(navigator.mediaDevices.__proto__, 'getUserMedia', {
+        get: function() {
+          return undefined; // Or throw an error
+        },
+        configurable: false
+      });
+    } catch (error) {
+      console.error("Error defining prototype getter:", error);
+    }
+  }
+})();
+
+(function() {
+  const pendingMediaResolvers = {};
+  let nextMediaPromiseId = 0;
+
+  function requestMediaPermissions(constraints) {
+    const mediaPromiseId = nextMediaPromiseId++;
+    const promise = new Promise((resolve, reject) => {
+      pendingMediaResolvers[mediaPromiseId] = (granted) => {
+        delete pendingMediaResolvers[mediaPromiseId];
+        resolve(granted);
+      };
+    });
+
+    window.parent.postMessage({
+      type: 'requestMediaPermission',
+      constraints: constraints,
+      promiseId: mediaPromiseId,
+    }, '*');
+
+    return promise;
+  }
+
+  let originalGetUserMedia = realOriginalGetUserMedia;
+
+  function interceptGetUserMedia() {
+    if (navigator.mediaDevices) {
+      Object.defineProperty(navigator.mediaDevices, 'getUserMedia', {
+        value: function(constraints) {
+          return requestMediaPermissions(constraints).then((granted) => {
+            if (granted) {
+              if (originalGetUserMedia) {
+                return originalGetUserMedia(constraints);
+              } else {
+                throw new Error("Original getUserMedia not available.");
+              }
+            } else {
+              throw new DOMException('Permission denied', 'NotAllowedError');
+            }
+          });
+        },
+        writable: false,
+        configurable: false
+      });
+    }
+  }
+
+  interceptGetUserMedia();
+
+  const observer = new MutationObserver(function(mutationsList, observer) {
+    for (const mutation of mutationsList) {
+      if (mutation.type === 'reconfigured' && mutation.name === 'getUserMedia' && mutation.object === navigator.mediaDevices) {
+        interceptGetUserMedia();
+      } else if (mutation.type === 'attributes' && mutation.attributeName === 'getUserMedia' && mutation.target === navigator.mediaDevices) {
+        interceptGetUserMedia();
+      } else if (mutation.type === 'childList' && mutation.addedNodes) {
+        mutation.addedNodes.forEach(node => {
+          if (node === navigator.mediaDevices) {
+            interceptGetUserMedia();
+          }
+        });
+      }
+    }
+  });
+
+  function interceptSpeechRecognition() {
+    if (!window.SpeechRecognition && !window.webkitSpeechRecognition) {
+      return;
+    }
+
+    const OriginalSpeechRecognition = window.SpeechRecognition || window.webkitSpeechRecognition;
+
+    const SpeechRecognitionWrapper = function(...args) {
+      const recognizer = new OriginalSpeechRecognition(...args);
+      const originalStart = recognizer.start.bind(recognizer);
+
+      recognizer.start = function() {
+        requestMediaPermissions({ audio: true }).then(granted => {
+          if (granted) {
+            originalStart();
+          } else {
+            const errorEvent = new SpeechRecognitionErrorEvent('error');
+            errorEvent.error = 'not-allowed'; // This is the standard error for permission denial.
+            recognizer.dispatchEvent(errorEvent);
+          }
+        });
+      };
+
+      return recognizer;
+    };
+
+    SpeechRecognitionWrapper.prototype = OriginalSpeechRecognition.prototype;
+    SpeechRecognitionWrapper.prototype.constructor = SpeechRecognitionWrapper;
+
+    if (window.SpeechRecognition) {
+      window.SpeechRecognition = SpeechRecognitionWrapper;
+    }
+    if (window.webkitSpeechRecognition) {
+      window.webkitSpeechRecognition = SpeechRecognitionWrapper;
+    }
+  }
+
+  interceptSpeechRecognition();
+
+  window.addEventListener('message', function(event) {
+    if (event.data) {
+      if (event.data.type === 'resolveMediaPermission') {
+        const { promiseId, granted } = event.data;
+        if (pendingMediaResolvers[promiseId]) {
+          pendingMediaResolvers[promiseId](granted);
+        }
+      }
+    }
+  });
+
+})();</script><script>((function(modelInformation) {
+  const originalFetch = window.fetch;
+  // TODO: b/421908508 - Move these out of the script and match all generative AI model calls.
+  let googleLlmBaseApiUrls = [
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.textModelName + ':streamGenerateContent',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.textModelName + ':generateContent',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.imageModelName + ':predict',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.imageModelName + ':predictLongRunning',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.imageEditModelName + ':generateContent',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.imageTransformModelName + ':generateContent',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.videoModelName + ':predict',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.videoModelName + ':predictLongRunning',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.ttsModelName + ':generateContent',
+  ];
+  modelInformation.deprecatedTextModelNames.forEach((modelName) => {
+    googleLlmBaseApiUrls.push(
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':streamGenerateContent',
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':generateContent',
+    );
+  });
+  modelInformation.deprecatedImageModelNames.forEach((modelName) => {
+    googleLlmBaseApiUrls.push(
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':predict',
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':predictLongRunning',
+    );
+  });
+
+  const pendingFetchResolvers = {};
+  let nextPromiseId = 0;
+
+  function handleStringInput(input, optionsArgument) {
+    const actualUrl = input;
+    const fetchCallArgs = [actualUrl, optionsArgument];
+    const effectiveOptions = optionsArgument || {};
+    const bodyForApiKeyCheck = effectiveOptions.body;
+    const bodyForPostMessage = effectiveOptions.body;
+    return { actualUrl, fetchCallArgs, effectiveOptions, bodyForApiKeyCheck, bodyForPostMessage };
+  }
+
+  function handleRequestInput(input, optionsArgument) {
+    const actualUrl = input.url;
+    const fetchCallArgs = [input, optionsArgument];
+    const effectiveOptions = { method: input.method, headers: new Headers(input.headers) };
+    let bodyForApiKeyCheck;
+    let bodyForPostMessage;
+
+    if (optionsArgument) {
+      if (optionsArgument.method) effectiveOptions.method = optionsArgument.method;
+      if (optionsArgument.headers) effectiveOptions.headers = new Headers(optionsArgument.headers);
+      if ('body' in optionsArgument) {
+        bodyForApiKeyCheck = optionsArgument.body;
+        bodyForPostMessage = optionsArgument.body;
+      } else {
+        bodyForApiKeyCheck = undefined;
+        bodyForPostMessage = input.body;
+      }
+    } else {
+      bodyForApiKeyCheck = undefined;
+      bodyForPostMessage = input.body;
+    }
+    return { actualUrl, fetchCallArgs, effectiveOptions, bodyForApiKeyCheck, bodyForPostMessage };
+  }
+
+  window.fetch = function(input, optionsArgument) {
+    let actualUrl;
+    let fetchCallArgs;
+    let effectiveOptions = {};
+    let bodyForApiKeyCheck;
+    let bodyForPostMessage;
+
+    if (typeof input === 'string') {
+      ({actualUrl, fetchCallArgs, effectiveOptions, bodyForApiKeyCheck, bodyForPostMessage} = handleStringInput(input, optionsArgument));
+    } else if (input instanceof Request) {
+      ({actualUrl, fetchCallArgs, effectiveOptions, bodyForApiKeyCheck, bodyForPostMessage} = handleRequestInput(input, optionsArgument));
+    } else {
+      return originalFetch.apply(window, [input, optionsArgument]);
+    }
+
+    effectiveOptions.method = effectiveOptions.method || 'GET';
+    if (!effectiveOptions.headers) {
+      effectiveOptions.headers = new Headers();
+    }
+
+
+    if (typeof actualUrl === 'string' && googleLlmBaseApiUrls.some((url) => actualUrl.startsWith(url))) {
+      let apiKeyIsNull = true;
+
+      const regex = new RegExp("models/([^:]+)");
+      const modelNameMatch = actualUrl.match(regex);
+      const modelName = modelNameMatch ? modelNameMatch[1] : 'unspecified';
+
+
+      try {
+        const urlObject = new URL(actualUrl);  // Use URL object for robust parsing
+        const apiKeyParam = urlObject.searchParams.get('key');
+        if (apiKeyParam) {
+          apiKeyIsNull = false;
+        }
+      } catch (e) {
+        // Continue checks even if URL parsing fails
+      }
+
+      if (apiKeyIsNull && effectiveOptions.headers) {
+        const h = new Headers(effectiveOptions.headers);
+        const apiKeyHeaderValue = h.get('X-API-Key') || h.get('x-api-key');
+        if (apiKeyHeaderValue) {
+          apiKeyIsNull = false;
+          return originalFetch.apply(window, fetchCallArgs);
+        }
+      }
+
+      if (apiKeyIsNull && effectiveOptions.method && ['POST', 'PUT', 'PATCH'].includes(effectiveOptions.method.toUpperCase()) && typeof bodyForApiKeyCheck === 'string') {
+        try {
+          const bodyData = JSON.parse(bodyForApiKeyCheck);
+          if (bodyData && bodyData.apiKey) {
+            apiKeyIsNull = false;
+            return originalFetch.apply(window, fetchCallArgs);
+          }
+        } catch (e) {
+          // Ignore JSON parsing errors
+        }
+      }
+
+      if(apiKeyIsNull) {
+        const promiseId = nextPromiseId++;
+        const promise = new Promise((resolve) => {
+          pendingFetchResolvers[promiseId] = (resolvedResponse) => {
+            delete pendingFetchResolvers[promiseId];
+            resolve(resolvedResponse);
+          };
+        });
+
+        let serializedBodyForPostMessage;
+        if (typeof bodyForPostMessage === 'string' || bodyForPostMessage == null) {
+            serializedBodyForPostMessage = bodyForPostMessage;
+        } else if (bodyForPostMessage instanceof ReadableStream) {
+            serializedBodyForPostMessage = null;
+        } else {
+            try {
+                serializedBodyForPostMessage = JSON.stringify(bodyForPostMessage);
+            } catch (e) {
+                serializedBodyForPostMessage = null;
+            }
+        }
+
+        const messageOptions = {
+            method: effectiveOptions.method,
+            headers: Object.fromEntries(new Headers(effectiveOptions.headers).entries()),
+            body: serializedBodyForPostMessage
+        };
+
+        window.parent.postMessage({
+          type: 'requestFetch',
+          url: actualUrl,
+          modelName: modelName,
+          options: messageOptions,
+          promiseId: promiseId,
+        }, '*');
+
+        return promise;
+      }
+      return originalFetch.apply(window, fetchCallArgs);
+    }
+    return originalFetch.apply(window, fetchCallArgs);
+  };
+
+  window.addEventListener('message', function(event) {
+    if (event.data && event.data.type === 'resolveFetch') {
+      const { promiseId, response } = event.data;
+      if (pendingFetchResolvers[promiseId]) {
+        try {
+          const reconstructedResponse = new Response(response.body, {
+            status: response.status,
+            statusText: response.statusText,
+            headers: new Headers(response.headers),
+          });
+          pendingFetchResolvers[promiseId](reconstructedResponse);
+        } catch (error) {
+          pendingFetchResolvers[promiseId](new Response(null, { status: 500, statusText: "Interceptor Response Reconstruction Error" }));
+        }
+      }
+    }
+  });
+
+}))({"textModelName":"gemini-2.5-flash-preview-09-2025","imageModelName":"imagen-4.0-generate-001","imageEditModelName":"gemini-2.5-flash-image-preview","imageTransformModelName":"gemini-3-pro-image-preview-11-2025","videoModelName":"veo-2.0-generate-001","ttsModelName":"gemini-2.5-flash-preview-tts","deprecatedTextModelNames":["gemini-2.0-flash","gemini-2.5-flash-preview-04-17","gemini-2.5-flash-preview-05-20"],"deprecatedImageModelNames":["imagen-3.0-generate-001","imagen-3.0-generate-002"]})</script><script>(function() {
+  const originalConsoleLog = console.log;
+  const originalConsoleError = console.error;
+
+    /**
+   * Normalizes an error event or a promise rejection reason into a structured error object.
+   * @param {*} errorEventOrReason The error object or reason.
+   * @return {object} Structured error data { message, name, stack }.
+   */
+  function getErrorObject(errorEventOrReason) {
+    if (errorEventOrReason instanceof Error) {
+      return {
+        message: errorEventOrReason.message,
+        name: errorEventOrReason.name,
+        stack: errorEventOrReason.stack,
+      };
+    }
+    // Fallback for non-Error objects.
+    try {
+      return {
+        message: JSON.stringify(errorEventOrReason),
+        name: 'UnknownErrorType',
+        stack: null,
+      };
+    } catch (e) {
+      return {
+        message: String(errorEventOrReason),
+        name: 'UnknownErrorTypeNonStringifiable',
+        stack: null,
+      };
+    }
+  }
+
+  /**
+   * Converts an array of arguments (from log/error) into a single string.
+   * Handles Error objects specially to include their message and stack.
+   * @param {Array<*>} args - Arguments passed to console methods.
+   * @return {string} A string representation of the arguments.
+   */
+  function stringifyArgs(args) {
+    return args
+      .map((arg) => {
+        if (arg instanceof Error) {
+          const {message, stack} = arg;
+          return `Error: ${message}${stack ? ('\nStack: ' + stack) : ''}`;
+        }
+        if (typeof arg === 'object' && arg !== null) {
+          try {
+            return JSON.stringify(arg);
+          } catch (error) {
+            return '[Circular Object]';
+          }
+        } else {
+          return String(arg);
+        }
+      })
+      .join(' ');
+  }
+
+  console.log = function(...args) {
+    const logString = stringifyArgs(args);
+    window.parent.postMessage({ type: 'log', message: logString }, '*');
+    originalConsoleLog.apply(console, args);
+  };
+
+  console.error = function(...args) {
+    let errorData;
+    if (args.length > 0 && args[0] instanceof Error) {
+      const err = args[0];
+      // If the first arg is an Error, capture its details.
+      errorData = {
+        type: 'error',
+        source: 'CONSOLE_ERROR',
+        ...getErrorObject(err),
+        rawArgsString: stringifyArgs(args.slice(1)),
+        timestamp: new Date().toISOString(),
+      };
+    } else {
+      // If not an Error object, treat all args as a general error message.
+      errorData = {
+        type: 'error',
+        source: 'CONSOLE_ERROR',
+        message: stringifyArgs(args),
+        name: 'ConsoleLoggedError',
+        stack: null,
+        timestamp: new Date().toISOString(),
+      };
+    }
+    window.parent.postMessage(errorData, '*');
+    originalConsoleError.apply(console, args);
+  };
+
+  // Listen for global unhandled synchronous errors.
+  window.addEventListener('error', function(event) {
+    const errorDetails = event.error ? getErrorObject(event.error) : {
+      message: event.message,
+      name: 'GlobalError',
+      stack: null,
+      filename: event.filename,
+      lineno: event.lineno,
+      colno: event.colno,
+    };
+
+    window.parent.postMessage({
+      type: 'error',
+      source: 'global',
+      ...errorDetails,
+      message: errorDetails.message || event.message,
+      timestamp: new Date().toISOString(),
+    }, '*');
+  });
+
+  // Listen for unhandled promise rejections (asynchronous errors).
+  window.addEventListener('unhandledrejection', function(event) {
+    const errorDetails = getErrorObject(event.reason);
+
+    window.parent.postMessage({
+      type: 'error',
+      source: 'unhandledrejection',
+      ...errorDetails,
+      message: errorDetails.message || 'Unhandled Promise Rejection',
+      timestamp: new Date().toISOString(),
+    }, '*');
+  });
+
+})();</script>
+    
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>คู่มือเชิงโต้ตอบ: การสร้างรายการสินค้าปลอดอากรใหม่</title>
+    <script src="https://cdn.tailwindcss.com/"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js" crossorigin="anonymous"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Sarabun:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Sarabun', sans-serif; }
+        
+        /* Chart Container Styling - MANDATORY constraints */
+        .chart-container {
+            position: relative;
+            width: 100%;
+            max-width: 800px;
+            margin-left: auto;
+            margin-right: auto;
+            height: 350px;
+            max-height: 400px;
+        }
+
+        /* Custom scrollbar for component tree */
+        .custom-scrollbar::-webkit-scrollbar { width: 6px; }
+        .custom-scrollbar::-webkit-scrollbar-track { background: #f1f1f1; }
+        .custom-scrollbar::-webkit-scrollbar-thumb { background: #d1d5db; border-radius: 4px; }
+        .custom-scrollbar::-webkit-scrollbar-thumb:hover { background: #9ca3af; }
+        
+        /* Interactive Field Styling */
+        .interactive-field {
+            transition: all 0.2s ease;
+            cursor: pointer;
+        }
+        .interactive-field:hover {
+            border-color: #D97706; /* Accent Color */
+            background-color: #FEF3C7; /* Soft Orange */
+        }
+        .interactive-field.active {
+            border-color: #D97706;
+            background-color: #FEF3C7;
+            box-shadow: 0 0 0 3px rgba(217, 119, 6, 0.2);
+        }
+
+        /* Animation */
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        .animate-fade-in {
+            animation: fadeIn 0.4s ease-out forwards;
+        }
+    </style>
+    <!-- Chosen Palette: Warm Neutrals (Background) & Clay/Orange (Accent) -->
+    <!-- Application Structure Plan: 
+         The app is designed as a "Step-by-Step Wizard" (6 Steps) mirroring the creation process in BASSnet.
+         - Sidebar: Linear navigation through the process phases.
+         - Main Area: Dynamic content switcher.
+         - Interactions: 
+           1. "Mock Forms": Users click non-functional inputs to read definitions (Learning by exploring).
+           2. "Inventory Simulator": A Chart.js visualization to explain stock logic (Reorder/Min/Max).
+           3. "Tree View": HTML-based visualization of component hierarchy.
+    -->
+    <!-- Visualization & Content Choices:
+         - Intro: Text + Action List (Goal: Inform).
+         - Category: Mock Dropdown UI (Goal: Inform).
+         - Components: CSS-styled nested list (Goal: Organize - Visualizing Hierarchy).
+         - General Info: Grid-based Mock Form (Goal: Inform/Organize - Contextual Definitions).
+         - Inventory: Line Chart (Chart.js) + Sliders (Goal: Change/Understand - Visualizing Stock Depletion).
+         - Finish: Summary Card (Goal: Inform).
+    -->
+    <!-- CONFIRMATION: NO SVG graphics used. NO Mermaid JS used. -->
+<style>*, ::before, ::after{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgb(59 130 246 / 0.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }::backdrop{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgb(59 130 246 / 0.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }/* ! tailwindcss v3.4.17 | MIT License | https://tailwindcss.com */*,::after,::before{box-sizing:border-box;border-width:0;border-style:solid;border-color:#e5e7eb}::after,::before{--tw-content:''}:host,html{line-height:1.5;-webkit-text-size-adjust:100%;-moz-tab-size:4;tab-size:4;font-family:ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";font-feature-settings:normal;font-variation-settings:normal;-webkit-tap-highlight-color:transparent}body{margin:0;line-height:inherit}hr{height:0;color:inherit;border-top-width:1px}abbr:where([title]){-webkit-text-decoration:underline dotted;text-decoration:underline dotted}h1,h2,h3,h4,h5,h6{font-size:inherit;font-weight:inherit}a{color:inherit;text-decoration:inherit}b,strong{font-weight:bolder}code,kbd,pre,samp{font-family:ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;font-feature-settings:normal;font-variation-settings:normal;font-size:1em}small{font-size:80%}sub,sup{font-size:75%;line-height:0;position:relative;vertical-align:baseline}sub{bottom:-.25em}sup{top:-.5em}table{text-indent:0;border-color:inherit;border-collapse:collapse}button,input,optgroup,select,textarea{font-family:inherit;font-feature-settings:inherit;font-variation-settings:inherit;font-size:100%;font-weight:inherit;line-height:inherit;letter-spacing:inherit;color:inherit;margin:0;padding:0}button,select{text-transform:none}button,input:where([type=button]),input:where([type=reset]),input:where([type=submit]){-webkit-appearance:button;background-color:transparent;background-image:none}:-moz-focusring{outline:auto}:-moz-ui-invalid{box-shadow:none}progress{vertical-align:baseline}::-webkit-inner-spin-button,::-webkit-outer-spin-button{height:auto}[type=search]{-webkit-appearance:textfield;outline-offset:-2px}::-webkit-search-decoration{-webkit-appearance:none}::-webkit-file-upload-button{-webkit-appearance:button;font:inherit}summary{display:list-item}blockquote,dd,dl,figure,h1,h2,h3,h4,h5,h6,hr,p,pre{margin:0}fieldset{margin:0;padding:0}legend{padding:0}menu,ol,ul{list-style:none;margin:0;padding:0}dialog{padding:0}textarea{resize:vertical}input::placeholder,textarea::placeholder{opacity:1;color:#9ca3af}[role=button],button{cursor:pointer}:disabled{cursor:default}audio,canvas,embed,iframe,img,object,svg,video{display:block;vertical-align:middle}img,video{max-width:100%;height:auto}[hidden]:where(:not([hidden=until-found])){display:none}.relative{position:relative}.sticky{position:sticky}.top-0{top:0px}.top-24{top:6rem}.z-50{z-index:50}.mx-auto{margin-left:auto;margin-right:auto}.mb-4{margin-bottom:1rem}.mr-2{margin-right:0.5rem}.mt-1{margin-top:0.25rem}.mt-6{margin-top:1.5rem}.mt-auto{margin-top:auto}.mb-2{margin-bottom:0.5rem}.mb-3{margin-bottom:0.75rem}.mb-6{margin-bottom:1.5rem}.mt-8{margin-top:2rem}.flex{display:flex}.grid{display:grid}.hidden{display:none}.h-16{height:4rem}.min-h-\[600px\]{min-height:600px}.min-h-screen{min-height:100vh}.w-full{width:100%}.min-w-0{min-width:0px}.max-w-7xl{max-width:80rem}.flex-shrink-0{flex-shrink:0}.flex-grow{flex-grow:1}.translate-x-1{--tw-translate-x:0.25rem;transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.transform{transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.list-inside{list-style-position:inside}.list-disc{list-style-type:disc}.list-none{list-style-type:none}.grid-cols-1{grid-template-columns:repeat(1, minmax(0, 1fr))}.flex-col{flex-direction:column}.items-start{align-items:flex-start}.items-end{align-items:flex-end}.items-center{align-items:center}.justify-between{justify-content:space-between}.gap-6{gap:1.5rem}.space-x-3 > :not([hidden]) ~ :not([hidden]){--tw-space-x-reverse:0;margin-right:calc(0.75rem * var(--tw-space-x-reverse));margin-left:calc(0.75rem * calc(1 - var(--tw-space-x-reverse)))}.space-y-2 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.5rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.5rem * var(--tw-space-y-reverse))}.space-x-2 > :not([hidden]) ~ :not([hidden]){--tw-space-x-reverse:0;margin-right:calc(0.5rem * var(--tw-space-x-reverse));margin-left:calc(0.5rem * calc(1 - var(--tw-space-x-reverse)))}.space-x-4 > :not([hidden]) ~ :not([hidden]){--tw-space-x-reverse:0;margin-right:calc(1rem * var(--tw-space-x-reverse));margin-left:calc(1rem * calc(1 - var(--tw-space-x-reverse)))}.space-y-3 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.75rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.75rem * var(--tw-space-y-reverse))}.space-y-6 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1.5rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1.5rem * var(--tw-space-y-reverse))}.overflow-hidden{overflow:hidden}.rounded-lg{border-radius:0.5rem}.rounded-xl{border-radius:0.75rem}.rounded{border-radius:0.25rem}.rounded-full{border-radius:9999px}.border{border-width:1px}.border-b{border-bottom-width:1px}.border-t{border-top-width:1px}.border-l-4{border-left-width:4px}.border-gray-100{--tw-border-opacity:1;border-color:rgb(243 244 246 / var(--tw-border-opacity, 1))}.border-gray-200{--tw-border-opacity:1;border-color:rgb(229 231 235 / var(--tw-border-opacity, 1))}.border-orange-100{--tw-border-opacity:1;border-color:rgb(255 237 213 / var(--tw-border-opacity, 1))}.border-\[\#D97706\]{--tw-border-opacity:1;border-color:rgb(217 119 6 / var(--tw-border-opacity, 1))}.border-gray-400{--tw-border-opacity:1;border-color:rgb(156 163 175 / var(--tw-border-opacity, 1))}.bg-\[\#D97706\]{--tw-bg-opacity:1;background-color:rgb(217 119 6 / var(--tw-bg-opacity, 1))}.bg-\[\#FDFBF7\]{--tw-bg-opacity:1;background-color:rgb(253 251 247 / var(--tw-bg-opacity, 1))}.bg-orange-50{--tw-bg-opacity:1;background-color:rgb(255 247 237 / var(--tw-bg-opacity, 1))}.bg-white{--tw-bg-opacity:1;background-color:rgb(255 255 255 / var(--tw-bg-opacity, 1))}.bg-\[\#4A403A\]{--tw-bg-opacity:1;background-color:rgb(74 64 58 / var(--tw-bg-opacity, 1))}.bg-gray-100{--tw-bg-opacity:1;background-color:rgb(243 244 246 / var(--tw-bg-opacity, 1))}.p-2{padding:0.5rem}.p-3{padding:0.75rem}.p-4{padding:1rem}.p-6{padding:1.5rem}.p-5{padding:1.25rem}.px-4{padding-left:1rem;padding-right:1rem}.py-6{padding-top:1.5rem;padding-bottom:1.5rem}.px-2{padding-left:0.5rem;padding-right:0.5rem}.px-8{padding-left:2rem;padding-right:2rem}.py-0\.5{padding-top:0.125rem;padding-bottom:0.125rem}.py-3{padding-top:0.75rem;padding-bottom:0.75rem}.pt-6{padding-top:1.5rem}.pb-4{padding-bottom:1rem}.pl-2{padding-left:0.5rem}.text-left{text-align:left}.text-center{text-align:center}.text-lg{font-size:1.125rem;line-height:1.75rem}.text-sm{font-size:0.875rem;line-height:1.25rem}.text-xs{font-size:0.75rem;line-height:1rem}.text-2xl{font-size:1.5rem;line-height:2rem}.text-3xl{font-size:1.875rem;line-height:2.25rem}.text-4xl{font-size:2.25rem;line-height:2.5rem}.text-base{font-size:1rem;line-height:1.5rem}.font-bold{font-weight:700}.font-medium{font-weight:500}.uppercase{text-transform:uppercase}.leading-tight{line-height:1.25}.tracking-wider{letter-spacing:0.05em}.text-\[\#4A403A\]{--tw-text-opacity:1;color:rgb(74 64 58 / var(--tw-text-opacity, 1))}.text-\[\#D97706\]{--tw-text-opacity:1;color:rgb(217 119 6 / var(--tw-text-opacity, 1))}.text-gray-400{--tw-text-opacity:1;color:rgb(156 163 175 / var(--tw-text-opacity, 1))}.text-gray-500{--tw-text-opacity:1;color:rgb(107 114 128 / var(--tw-text-opacity, 1))}.text-gray-800{--tw-text-opacity:1;color:rgb(31 41 55 / var(--tw-text-opacity, 1))}.text-orange-900{--tw-text-opacity:1;color:rgb(124 45 18 / var(--tw-text-opacity, 1))}.text-white{--tw-text-opacity:1;color:rgb(255 255 255 / var(--tw-text-opacity, 1))}.text-gray-600{--tw-text-opacity:1;color:rgb(75 85 99 / var(--tw-text-opacity, 1))}.text-gray-700{--tw-text-opacity:1;color:rgb(55 65 81 / var(--tw-text-opacity, 1))}.opacity-20{opacity:0.2}.shadow-sm{--tw-shadow:0 1px 2px 0 rgb(0 0 0 / 0.05);--tw-shadow-colored:0 1px 2px 0 var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-lg{--tw-shadow:0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);--tw-shadow-colored:0 10px 15px -3px var(--tw-shadow-color), 0 4px 6px -4px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-md{--tw-shadow:0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);--tw-shadow-colored:0 4px 6px -1px var(--tw-shadow-color), 0 2px 4px -2px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.grayscale{--tw-grayscale:grayscale(100%);filter:var(--tw-blur) var(--tw-brightness) var(--tw-contrast) var(--tw-grayscale) var(--tw-hue-rotate) var(--tw-invert) var(--tw-saturate) var(--tw-sepia) var(--tw-drop-shadow)}.filter{filter:var(--tw-blur) var(--tw-brightness) var(--tw-contrast) var(--tw-grayscale) var(--tw-hue-rotate) var(--tw-invert) var(--tw-saturate) var(--tw-sepia) var(--tw-drop-shadow)}.transition-all{transition-property:all;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.transition-shadow{transition-property:box-shadow;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.duration-200{transition-duration:200ms}.hover\:scale-105:hover{--tw-scale-x:1.05;--tw-scale-y:1.05;transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.hover\:bg-\[\#B45309\]:hover{--tw-bg-opacity:1;background-color:rgb(180 83 9 / var(--tw-bg-opacity, 1))}.hover\:bg-gray-50:hover{--tw-bg-opacity:1;background-color:rgb(249 250 251 / var(--tw-bg-opacity, 1))}.hover\:text-\[\#D97706\]:hover{--tw-text-opacity:1;color:rgb(217 119 6 / var(--tw-text-opacity, 1))}.hover\:shadow-md:hover{--tw-shadow:0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);--tw-shadow-colored:0 4px 6px -1px var(--tw-shadow-color), 0 2px 4px -2px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}@media (min-width: 640px){.sm\:block{display:block}.sm\:px-6{padding-left:1.5rem;padding-right:1.5rem}}@media (min-width: 768px){.md\:block{display:block}.md\:flex{display:flex}.md\:w-64{width:16rem}.md\:grid-cols-2{grid-template-columns:repeat(2, minmax(0, 1fr))}.md\:flex-row{flex-direction:row}.md\:text-xl{font-size:1.25rem;line-height:1.75rem}}@media (min-width: 1024px){.lg\:px-8{padding-left:2rem;padding-right:2rem}}</style></head>
+<body class="bg-[#FDFBF7] text-[#4A403A] min-h-screen flex flex-col">
+
+    <!-- Header -->
+    <header class="bg-white shadow-sm border-b border-gray-200 sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
+            <div class="flex items-center space-x-3">
+                <div class="bg-[#D97706] text-white p-2 rounded-lg font-bold text-lg shadow-sm">BASSnet</div>
+                <div>
+                    <h1 class="text-lg md:text-xl font-bold text-gray-800 leading-tight">คู่มือการสร้างรายการสินค้าปลอดอากรใหม่</h1>
+                    <p class="text-xs text-gray-500 hidden sm:block">Creating a New Bonded Store Item</p>
+                </div>
+            </div>
+            <div class="text-sm text-gray-500 hidden md:flex items-center">
+                <span class="mr-2">สถานะ:</span>
+                <span id="progress-text" class="font-bold text-[#D97706]">บทนำ &amp; การเข้าถึง</span>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content Layout -->
+    <main class="flex-grow max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 w-full flex flex-col md:flex-row gap-6">
+        
+        <!-- Sidebar Navigation (Desktop) / Top Nav (Mobile) -->
+        <nav class="md:w-64 flex-shrink-0">
+            <div class="bg-white rounded-xl shadow-sm border border-gray-200 p-4 sticky top-24">
+                <h3 class="font-bold text-gray-400 uppercase text-xs mb-4 tracking-wider">ขั้นตอนการทำงาน</h3>
+                <ul class="space-y-2" id="nav-list">
+                <li>
+                    <button onclick="goToStep(0)" class="w-full text-left px-4 py-3 rounded-lg text-sm font-medium transition-all duration-200 flex items-center space-x-3
+                        bg-[#4A403A] text-white shadow-md transform translate-x-1">
+                        <span class="text-base">📍</span>
+                        <span>1. บทนำ &amp; การเข้าถึง</span>
+                    </button>
+                </li>
+            
+                <li>
+                    <button onclick="goToStep(1)" class="w-full text-left px-4 py-3 rounded-lg text-sm font-medium transition-all duration-200 flex items-center space-x-3
+                        text-gray-600 hover:bg-gray-50 hover:text-[#D97706]">
+                        <span class="text-base">📂</span>
+                        <span>2. หมวดหมู่ &amp; เจ้าของ</span>
+                    </button>
+                </li>
+            
+                <li>
+                    <button onclick="goToStep(2)" class="w-full text-left px-4 py-3 rounded-lg text-sm font-medium transition-all duration-200 flex items-center space-x-3
+                        text-gray-600 hover:bg-gray-50 hover:text-[#D97706]">
+                        <span class="text-base">🔗</span>
+                        <span>3. การเชื่อมต่อส่วนประกอบ</span>
+                    </button>
+                </li>
+            
+                <li>
+                    <button onclick="goToStep(3)" class="w-full text-left px-4 py-3 rounded-lg text-sm font-medium transition-all duration-200 flex items-center space-x-3
+                        text-gray-600 hover:bg-gray-50 hover:text-[#D97706]">
+                        <span class="text-base">📝</span>
+                        <span>4. ข้อมูลทั่วไป (Info)</span>
+                    </button>
+                </li>
+            
+                <li>
+                    <button onclick="goToStep(4)" class="w-full text-left px-4 py-3 rounded-lg text-sm font-medium transition-all duration-200 flex items-center space-x-3
+                        text-gray-600 hover:bg-gray-50 hover:text-[#D97706]">
+                        <span class="text-base">📊</span>
+                        <span>5. ข้อมูลสินค้าคงคลัง</span>
+                    </button>
+                </li>
+            
+                <li>
+                    <button onclick="goToStep(5)" class="w-full text-left px-4 py-3 rounded-lg text-sm font-medium transition-all duration-200 flex items-center space-x-3
+                        text-gray-600 hover:bg-gray-50 hover:text-[#D97706]">
+                        <span class="text-base">✅</span>
+                        <span>6. สรุป &amp; ตรวจสอบ</span>
+                    </button>
+                </li>
+            </ul>
+                
+                <!-- Helper Box -->
+                <div class="mt-6 pt-6 border-t border-gray-100 hidden md:block">
+                    <div class="bg-orange-50 p-3 rounded-lg text-sm text-orange-900 border border-orange-100">
+                        <strong>💡 คำแนะนำ:</strong> 
+                        <p class="mt-1 text-xs">ในขั้นตอนที่มีแบบฟอร์มจำลอง คุณสามารถ <u>คลิกที่ช่องข้อมูล</u> เพื่อดูคำอธิบายของช่องนั้นๆ ได้ทันที</p>
+                    </div>
+                </div>
+            </div>
+        </nav>
+
+        <!-- Content Area -->
+        <div class="flex-grow w-full min-w-0"> <!-- min-w-0 prevents flex child overflow -->
+            <div id="content-area" class="bg-white rounded-xl shadow-sm border border-gray-200 min-h-[600px] p-6 relative overflow-hidden">
+                <div class="mb-6 pb-4 border-b border-gray-100 flex justify-between items-end animate-fade-in">
+                    <div>
+                        <h2 class="text-2xl font-bold text-[#4A403A]">1. บทนำ &amp; การเข้าถึง</h2>
+                        <p class="text-gray-500 text-sm mt-1">ขั้นตอนที่ 1 จาก 6</p>
+                    </div>
+                    <div class="text-4xl opacity-20 filter grayscale">📍</div>
+                </div>
+            
+                    <div class="space-y-6 animate-fade-in">
+                        <div class="bg-orange-50 p-6 rounded-lg border border-orange-100 flex items-start space-x-4">
+                            <div class="text-3xl">👋</div>
+                            <div>
+                                <h3 class="font-bold text-lg text-[#D97706] mb-2">ยินดีต้อนรับสู่คู่มือ BASSnet</h3>
+                                <p class="text-gray-700">แอพพลิเคชั่นนี้จะพาคุณไปเรียนรู้วิธีการสร้าง <strong>"Bonded Store Item" (สินค้าปลอดอากร)</strong> ทีละขั้นตอน พร้อมจำลองการทำงานจริงเพื่อให้คุณเข้าใจระบบได้ดียิ่งขึ้น</p>
+                            </div>
+                        </div>
+                        
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                            <div class="bg-white p-5 rounded-lg border border-gray-200 shadow-sm hover:shadow-md transition-shadow">
+                                <h4 class="font-bold text-gray-800 mb-3 border-l-4 border-[#D97706] pl-2">1. การเข้าถึงหน้าจอ</h4>
+                                <ul class="list-none text-gray-600 space-y-3 text-sm">
+                                    <li class="flex items-center"><span class="bg-gray-100 text-gray-500 rounded px-2 py-0.5 text-xs mr-2">Step 1</span> ไปที่โมดูล <strong>Material (วัสดุ)</strong></li>
+                                    <li class="flex items-center"><span class="bg-gray-100 text-gray-500 rounded px-2 py-0.5 text-xs mr-2">Step 2</span> คลิกเมนู <strong>Bonded Stores</strong></li>
+                                    <li class="flex items-center"><span class="bg-gray-100 text-gray-500 rounded px-2 py-0.5 text-xs mr-2">Step 3</span> กดปุ่ม <strong>New Bonded Stores</strong></li>
+                                </ul>
+                            </div>
+                            <div class="bg-white p-5 rounded-lg border border-gray-200 shadow-sm hover:shadow-md transition-shadow">
+                                <h4 class="font-bold text-gray-800 mb-3 border-l-4 border-gray-400 pl-2">สิ่งที่คุณจะได้เรียนรู้</h4>
+                                <ul class="list-disc list-inside text-gray-600 space-y-2 text-sm">
+                                    <li>ความหมายของฟิลด์ข้อมูลสำคัญ</li>
+                                    <li>การตั้งค่าสินค้าคงคลัง (Inventory Logic)</li>
+                                    <li>การเชื่อมต่อกับส่วนประกอบเรือ (Components)</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <div class="mt-8 text-center">
+                            <button onclick="nextStep()" class="bg-[#D97706] hover:bg-[#B45309] text-white px-8 py-3 rounded-full font-bold shadow-lg transition-all transform hover:scale-105 flex items-center mx-auto space-x-2">
+                                <span>เริ่มขั้นตอนแรก</span>
+                                <span>👉</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+        </div>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-white border-t border-gray-200 mt-auto">
+        <div class="max-w-7xl mx-auto py-6 px-4 text-center text-gray-400 text-xs">
+            อ้างอิงจากเอกสาร: Creating a New Bonded Store Item.pdf | พัฒนาเพื่อการเรียนรู้ระบบ BASSnet
+        </div>
+    </footer>
+
+    <!-- JavaScript Application Logic -->
+    <script>
+        // --- DATA STORE ---
+        
+        // Navigation Steps
+        const steps = [
+            { id: 'intro', title: '1. บทนำ & การเข้าถึง', icon: '📍' },
+            { id: 'category', title: '2. หมวดหมู่ & เจ้าของ', icon: '📂' },
+            { id: 'components', title: '3. การเชื่อมต่อส่วนประกอบ', icon: '🔗' },
+            { id: 'general', title: '4. ข้อมูลทั่วไป (Info)', icon: '📝' },
+            { id: 'inventory', title: '5. ข้อมูลสินค้าคงคลัง', icon: '📊' },
+            { id: 'finish', title: '6. สรุป & ตรวจสอบ', icon: '✅' }
+        ];
+
+        // Field Definitions (Extracted from Source Report)
+        const fieldDefinitions = {
+            "Material ID": "รหัสเฉพาะของรายการ (Unique ID)",
+            "Material Name": "ชื่อของรายการเพื่อระบุตัวตน (เช่น Cigars)",
+            "Primary Group": "กลุ่มหลักที่รายการนี้จัดอยู่ (เลือกจากเมนู)",
+            "Sub Group": "กลุ่มย่อยของรายการ",
+            "Hazardous": "ระบุหมวดหมู่หากรายการนี้เป็นวัตถุอันตราย",
+            "Harmonized Sys": "รหัสระบบที่สอดคล้องกัน (HS Code) สำหรับพิธีการศุลกากร",
+            "Supplier Group": "กลุ่มซัพพลายเออร์ที่วัสดุนี้สังกัดอยู่",
+            "Disposal Method": "วิธีการกำจัดที่เหมาะสมหลังการใช้งาน",
+            "Lead Time": "ระยะเวลาการรอคอยสินค้านับจากสั่งซื้อจนถึงได้รับของ (วัน/เดือน)",
+            "Narcotic": "ระบุว่าเป็นรายการยาเสพติดหรือไม่ (ใช้ได้เฉพาะบางหมวด)",
+            "Critical": "ระบุว่าเป็นวัสดุสำคัญ/วิกฤตหรือไม่",
+            "Use as Sub Component": "หากเลือก จะสามารถแปลงเป็นส่วนประกอบย่อยได้ในภายหลัง",
+            "Certificate No": "เลขที่ใบรับรอง (Class หรือ Maker certificate)",
+            "Maker": "บริษัทผู้ผลิตรายการนี้ (ใช้ปุ่ม Lookup)",
+            "Maker's No": "หมายเลขระบุรายการของผู้ผลิต",
+            "Unit": "หน่วยนับของรายการ",
+            "Drawing No": "หมายเลขแบบ (Drawing Number)",
+            "Finance Account": "บัญชีการเงินที่ผูกกับรายการนี้เพื่อการลงบัญชี",
+            "Cost Center": "ศูนย์ต้นทุนที่จะรับภาระค่าใช้จ่ายเมื่อมีการซื้อ",
+            "Fleet Material ID": "รหัสวัสดุสำหรับทั้งกองเรือ (อิสระตามบริษัทกำหนด)",
+            "Kind": "ประเภทเฉพาะของรายการตามคำจำกัดความของท่าเรือ",
+            "Last Currency": "สกุลเงินที่ซื้อครั้งล่าสุด",
+            "Last Price": "ราคาซื้อครั้งล่าสุด",
+            "Item Price": "ราคาปัจจุบันของรายการ",
+            "Minimum Stock Level": "ปริมาณสต็อกขั้นต่ำที่ยอมรับได้ในคลัง",
+            "Maximum Stock Level": "ปริมาณสต็อกสูงสุดที่ยอมรับได้ในคลัง",
+            "Reorder Stock Level": "จุดสั่งซื้อซ้ำ (เมื่อสต็อกลดลงถึงจุดนี้ควรสั่งซื้อเพิ่ม)",
+            "Reorder Quantity": "ปริมาณที่จะสั่งซื้อเมื่อถึงจุดสั่งซื้อซ้ำ",
+            "Working Quantity": "ของที่กำลังใช้งานอยู่ (Active Use) ไม่นับเป็นสต็อกสำรอง",
+            "Total Stock": "จำนวนสต็อกที่มีอยู่จริงทั้งหมดในทุกตำแหน่ง",
+            "Location Details": "ข้อมูลตำแหน่งเก็บของ (Store Location) และจำนวนที่มี ต้องกด Connect เพื่อเลือก"
+        };
+
+        // State Management
+        let currentStepIndex = 0;
+        let inventoryChart = null;
+        // Simulation Default Params
+        let simStock = 30; 
+        let simReorder = 10;
+        let simMin = 5;
+        let simConsumption = 1;
+
+        // --- DOM ELEMENTS ---
+        const navList = document.getElementById('nav-list');
+        const contentArea = document.getElementById('content-area');
+        const progressText = document.getElementById('progress-text');
+
+        // --- RENDER FUNCTIONS ---
+
+        function renderNav() {
+            navList.innerHTML = steps.map((step, index) => `
+                <li>
+                    <button onclick="goToStep(${index})" 
+                        class="w-full text-left px-4 py-3 rounded-lg text-sm font-medium transition-all duration-200 flex items-center space-x-3
+                        ${index === currentStepIndex ? 'bg-[#4A403A] text-white shadow-md transform translate-x-1' : 'text-gray-600 hover:bg-gray-50 hover:text-[#D97706]'}">
+                        <span class="text-base">${step.icon}</span>
+                        <span>${step.title}</span>
+                    </button>
+                </li>
+            `).join('');
+            
+            progressText.innerText = steps[currentStepIndex].title.split('.')[1].trim();
+        }
+
+        function renderContent() {
+            const step = steps[currentStepIndex];
+            let html = '';
+
+            // Common Header
+            html += `
+                <div class="mb-6 pb-4 border-b border-gray-100 flex justify-between items-end animate-fade-in">
+                    <div>
+                        <h2 class="text-2xl font-bold text-[#4A403A]">${step.title}</h2>
+                        <p class="text-gray-500 text-sm mt-1">ขั้นตอนที่ ${currentStepIndex + 1} จาก ${steps.length}</p>
+                    </div>
+                    <div class="text-4xl opacity-20 filter grayscale">${step.icon}</div>
+                </div>
+            `;
+
+            // Step Content Switcher
+            if (step.id === 'intro') {
+                html += `
+                    <div class="space-y-6 animate-fade-in">
+                        <div class="bg-orange-50 p-6 rounded-lg border border-orange-100 flex items-start space-x-4">
+                            <div class="text-3xl">👋</div>
+                            <div>
+                                <h3 class="font-bold text-lg text-[#D97706] mb-2">ยินดีต้อนรับสู่คู่มือ BASSnet</h3>
+                                <p class="text-gray-700">แอพพลิเคชั่นนี้จะพาคุณไปเรียนรู้วิธีการสร้าง <strong>"Bonded Store Item" (สินค้าปลอดอากร)</strong> ทีละขั้นตอน พร้อมจำลองการทำงานจริงเพื่อให้คุณเข้าใจระบบได้ดียิ่งขึ้น</p>
+                            </div>
+                        </div>
+                        
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                            <div class="bg-white p-5 rounded-lg border border-gray-200 shadow-sm hover:shadow-md transition-shadow">
+                                <h4 class="font-bold text-gray-800 mb-3 border-l-4 border-[#D97706] pl-2">1. การเข้าถึงหน้าจอ</h4>
+                                <ul class="list-none text-gray-600 space-y-3 text-sm">
+                                    <li class="flex items-center"><span class="bg-gray-100 text-gray-500 rounded px-2 py-0.5 text-xs mr-2">Step 1</span> ไปที่โมดูล <strong>Material (วัสดุ)</strong></li>
+                                    <li class="flex items-center"><span class="bg-gray-100 text-gray-500 rounded px-2 py-0.5 text-xs mr-2">Step 2</span> คลิกเมนู <strong>Bonded Stores</strong></li>
+                                    <li class="flex items-center"><span class="bg-gray-100 text-gray-500 rounded px-2 py-0.5 text-xs mr-2">Step 3</span> กดปุ่ม <strong>New Bonded Stores</strong></li>
+                                </ul>
+                            </div>
+                            <div class="bg-white p-5 rounded-lg border border-gray-200 shadow-sm hover:shadow-md transition-shadow">
+                                <h4 class="font-bold text-gray-800 mb-3 border-l-4 border-gray-400 pl-2">สิ่งที่คุณจะได้เรียนรู้</h4>
+                                <ul class="list-disc list-inside text-gray-600 space-y-2 text-sm">
+                                    <li>ความหมายของฟิลด์ข้อมูลสำคัญ</li>
+                                    <li>การตั้งค่าสินค้าคงคลัง (Inventory Logic)</li>
+                                    <li>การเชื่อมต่อกับส่วนประกอบเรือ (Components)</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <div class="mt-8 text-center">
+                            <button onclick="nextStep()" class="bg-[#D97706] hover:bg-[#B45309] text-white px-8 py-3 rounded-full font-bold shadow-lg transition-all transform hover:scale-105 flex items-center mx-auto space-x-2">
+                                <span>เริ่มขั้นตอนแรก</span>
+                                <span>👉</span>
+                            </button>
+                        </div>
+                    </div>
+                `;
+            } else if (step.id === 'category') {
+                html += `
+                    <div class="space-y-6 animate-fade-in">
+                        <p class="text-gray-600">ในหน้าต่าง <strong>New Material Wizard</strong> สิ่งแรกที่ต้องทำคือการระบุหมวดหมู่และเจ้าของ การเลือกนี้จะกำหนดรูปแบบการทำงานของระบบในภายหลัง</p>
+                        
+                        <!-- Interactive Mock Form -->
+                        <div class="bg-gray-50 p-6 rounded-xl border border-gray-200 relative group">
+                            <div class="absolute top-0 right-0 bg-gray-200 text-xs px-3 py-1 rounded-bl-lg text-gray-500 font-mono">Mock UI</div>
+                            
+                            <div class="max-w-lg mx-auto bg-white p-6 shadow-sm rounded-lg mt-2 border border-gray-300">
+                                <h4 class="font-bold text-gray-700 mb-4 border-b pb-2">Material Category</h4>
+                                
+                                <div class="space-y-4">
+                                    <div class="space-y-1">
+                                        <label class="text-xs font-bold text-gray-700">* Category (หมวดหมู่)</label>
+                                        <div class="interactive-field border border-gray-300 rounded p-2 text-sm flex justify-between items-center bg-white" onclick="showDefinition('Primary Group', 'เลือกหมวดหมู่เป็น <strong>Bonded Stores</strong> <br>สำคัญ: การเลือกนี้จะกำหนดการจัดการ Purchase Orders, Receipts และ Consumption Rates')">
+                                            <span>Bonded Stores</span>
+                                            <span class="text-gray-400">▼</span>
+                                        </div>
+                                    </div>
+                                    
+                                    <div class="space-y-1">
+                                        <label class="text-xs font-bold text-gray-700">* Owner (เจ้าของ/กลุ่มเรือ)</label>
+                                        <div class="flex space-x-2">
+                                            <div class="interactive-field flex-1 border border-gray-300 rounded p-2 text-sm bg-gray-50 text-gray-600" onclick="showDefinition('Supplier Group', 'ระบุ <strong>Distribution Group</strong> หรือชื่อเรือเฉพาะเจาะจงที่ใช้วัสดุนี้ <br>เคล็ดลับ: สามารถเปลี่ยนภายหลังได้หากไม่มี Transaction ค้างอยู่')">
+                                                AFFI - MT Asian Feeder
+                                            </div>
+                                            <button class="bg-gray-100 px-3 rounded text-xs border border-gray-300 hover:bg-gray-200">...</button>
+                                        </div>
+                                    </div>
+
+                                    <div class="flex items-center space-x-2 pt-2 p-2 rounded hover:bg-orange-50 cursor-pointer transition-colors" onclick="showDefinition('Activate', '<strong>แนะนำให้เลือก:</strong> หากเลือกช่องนี้ คุณจะสามารถใส่ข้อมูล Inventory (Stock/Price) สำหรับเรือลำปัจจุบันได้ทันทีในขั้นตอนที่ 4')">
+                                        <div class="w-4 h-4 bg-[#D97706] rounded flex items-center justify-center text-white text-xs">✓</div>
+                                        <label class="text-sm text-gray-700 cursor-pointer">Activate for selected vessel</label>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Dynamic Explanation Panel -->
+                        <div id="field-explanation" class="bg-blue-50 p-4 rounded-lg border border-blue-100 text-blue-900 text-sm hidden animate-fade-in shadow-sm">
+                            <!-- Injected JS Content -->
+                        </div>
+
+                        ${renderNavButtons()}
+                    </div>
+                `;
+            } else if (step.id === 'components') {
+                html += `
+                    <div class="space-y-6 animate-fade-in">
+                        <div class="flex flex-col md:flex-row gap-6">
+                            <!-- Left: Tree View -->
+                            <div class="flex-1">
+                                <h3 class="font-bold text-gray-700 mb-2 text-sm">เลือก Component ที่ต้องการเชื่อมโยง</h3>
+                                <div class="bg-white border border-gray-300 rounded-lg p-4 h-80 overflow-y-auto custom-scrollbar shadow-inner">
+                                    <ul class="text-sm space-y-2 font-mono text-gray-600">
+                                        <li class="pl-2 cursor-pointer hover:text-gray-900">
+                                            <span class="text-gray-400">▶</span> 17 Service to ship
+                                        </li>
+                                        <li class="pl-2 cursor-pointer hover:text-gray-900">
+                                            <span class="text-gray-400">▶</span> 18 Nautical info
+                                        </li>
+                                        <li class="pl-2">
+                                            <span class="text-gray-800">▼</span> 19 Consumption articles
+                                            <ul class="pl-6 space-y-1 mt-1 border-l-2 border-gray-100 ml-1">
+                                                <li class="hover:bg-orange-50 p-1 rounded cursor-pointer">⚪ 191 Lubricants general</li>
+                                                <li class="hover:bg-orange-50 p-1 rounded cursor-pointer">⚪ 192 Chemicals general</li>
+                                                <li class="hover:bg-orange-50 p-1 rounded cursor-pointer">⚪ 193 Tools and jigs</li>
+                                                <li class="bg-orange-100 text-[#D97706] p-1 rounded font-bold cursor-pointer border border-orange-200 flex justify-between items-center shadow-sm">
+                                                    <span>✅ 198 Provision stores</span>
+                                                    <span class="text-xs bg-white px-1 rounded text-orange-600">Selected</span>
+                                                </li>
+                                                <li class="hover:bg-orange-50 p-1 rounded cursor-pointer">⚪ 199 Ball and roller bearings</li>
+                                            </ul>
+                                        </li>
+                                        <li class="pl-2 mt-2 opacity-50"><span class="text-gray-400">▶</span> 2 Hull</li>
+                                        <li class="pl-2 opacity-50"><span class="text-gray-400">▶</span> 3 Equipments for cargo</li>
+                                    </ul>
+                                </div>
+                            </div>
+
+                            <!-- Right: Info Panel -->
+                            <div class="md:w-1/3 space-y-4">
+                                <div class="bg-yellow-50 p-4 rounded-lg border border-yellow-100 text-sm shadow-sm">
+                                    <h4 class="font-bold text-yellow-800 mb-2">ทำไมต้องเชื่อมต่อ?</h4>
+                                    <p class="text-gray-700 mb-2">การเชื่อมต่อวัสดุเข้ากับ Component (เช่น Provision Stores) ช่วยให้:</p>
+                                    <ul class="list-disc list-inside text-gray-600 space-y-1 ml-1">
+                                        <li>ค้นหาวัสดุได้ง่ายขึ้น</li>
+                                        <li>ดูประวัติการบำรุงรักษาได้ชัดเจน</li>
+                                        <li>จัดกลุ่มค่าใช้จ่ายได้ถูกต้อง</li>
+                                    </ul>
+                                </div>
+                                
+                                <div class="bg-gray-100 p-4 rounded-lg border border-gray-200 text-xs text-gray-500">
+                                    <strong>Note:</strong> คุณสามารถกดข้าม (Skip) ขั้นตอนนี้ได้ และไปเชื่อมต่อภายหลังโดยใช้ปุ่ม 'Connect' ในหน้าจอหลัก
+                                </div>
+                            </div>
+                        </div>
+
+                        ${renderNavButtons()}
+                    </div>
+                `;
+            } else if (step.id === 'general') {
+                html += `
+                    <div class="space-y-4 animate-fade-in">
+                        <div class="flex justify-between items-center bg-gray-50 p-3 rounded-lg border border-gray-200">
+                            <p class="text-gray-600 text-sm">💡 <strong>Interactive Task:</strong> คลิกที่ช่องต่างๆ ในแบบฟอร์มเพื่อดูคำอธิบาย (Data Dictionary)</p>
+                            <span class="text-xs bg-white border px-2 py-1 rounded text-gray-400">Scroll เพื่อดูข้อมูลทั้งหมด</span>
+                        </div>
+                        
+                        <!-- Interactive Form Grid -->
+                        <div class="bg-white p-6 rounded-xl border border-gray-300 shadow-sm relative grid grid-cols-1 lg:grid-cols-2 gap-6">
+                             <!-- Left Col -->
+                            <div class="space-y-4">
+                                <div class="relative">
+                                    <label class="block text-xs font-bold text-gray-500 mb-1">* Material ID</label>
+                                    <input type="text" value="852001" class="interactive-field w-full border border-gray-300 rounded px-3 py-2 text-sm bg-gray-50" readonly onclick="showDef('Material ID')">
+                                </div>
+                                
+                                <div>
+                                    <label class="block text-xs font-bold text-gray-500 mb-1">* Material Name</label>
+                                    <input type="text" value="Cigars" class="interactive-field w-full border border-gray-300 rounded px-3 py-2 text-sm font-medium text-gray-800" readonly onclick="showDef('Material Name')">
+                                </div>
+
+                                <div class="grid grid-cols-2 gap-4">
+                                    <div><label class="block text-xs font-bold text-gray-500 mb-1">Primary Group</label>
+                                    <div class="interactive-field w-full border border-gray-300 rounded px-3 py-2 text-sm text-gray-400" onclick="showDef('Primary Group')">Select...</div></div>
+
+                                    <div><label class="block text-xs font-bold text-gray-500 mb-1">Sub Group</label>
+                                    <div class="interactive-field w-full border border-gray-300 rounded px-3 py-2 text-sm text-gray-400" onclick="showDef('Sub Group')">Select...</div></div>
+                                </div>
+
+                                <div><label class="block text-xs font-bold text-gray-500 mb-1">Harmonized Sys (HS Code)</label>
+                                <div class="interactive-field w-full border border-gray-300 rounded px-3 py-2 text-sm text-gray-400" onclick="showDef('Harmonized Sys')">Select HS Code...</div></div>
+
+                                <div><label class="block text-xs font-bold text-gray-500 mb-1">Unit</label>
+                                <div class="interactive-field w-full border border-gray-300 rounded px-3 py-2 text-sm text-gray-800 font-medium" onclick="showDef('Unit')">PCS (Pieces)</div></div>
+                            </div>
+                            
+                            <!-- Right Col -->
+                            <div class="space-y-4">
+                                <div class="flex items-end space-x-3">
+                                    <div class="flex-1">
+                                        <label class="block text-xs font-bold text-gray-500 mb-1">Lead Time</label>
+                                        <input type="number" value="5" class="interactive-field w-full border border-gray-300 rounded px-3 py-2 text-sm" readonly onclick="showDef('Lead Time')">
+                                    </div>
+                                    <div class="flex space-x-2 pb-2">
+                                        <span class="text-xs bg-gray-200 px-2 py-1 rounded">Days</span>
+                                        <span class="text-xs text-gray-400 px-2 py-1">Months</span>
+                                    </div>
+                                </div>
+
+                                <div><label class="block text-xs font-bold text-gray-500 mb-1">Certificate No.</label>
+                                <input type="text" placeholder="Optional" class="interactive-field w-full border border-gray-300 rounded px-3 py-2 text-sm" readonly onclick="showDef('Certificate No')"></div>
+
+                                <div><label class="block text-xs font-bold text-gray-500 mb-1">Maker / Manufacturer</label>
+                                <div class="flex space-x-2">
+                                    <input type="text" class="interactive-field flex-1 border border-gray-300 rounded px-3 py-2 text-sm" readonly onclick="showDef('Maker')">
+                                    <button class="bg-gray-100 border px-3 rounded text-xs">🔍</button>
+                                </div></div>
+
+                                <div><label class="block text-xs font-bold text-gray-500 mb-1">Finance Account</label>
+                                <div class="flex space-x-2">
+                                    <input type="text" class="interactive-field flex-1 border border-gray-300 rounded px-3 py-2 text-sm" readonly onclick="showDef('Finance Account')">
+                                    <button class="bg-gray-100 border px-3 rounded text-xs">...</button>
+                                </div></div>
+
+                                <div class="flex space-x-6 pt-2 bg-gray-50 p-2 rounded border border-dashed border-gray-300">
+                                    <label class="flex items-center space-x-2 text-xs cursor-pointer interactive-field p-1 rounded" onclick="showDef('Narcotic')"><input type="checkbox" disabled> <span>Narcotic</span></label>
+                                    <label class="flex items-center space-x-2 text-xs cursor-pointer interactive-field p-1 rounded" onclick="showDef('Critical')"><input type="checkbox" disabled> <span>Critical</span></label>
+                                    <label class="flex items-center space-x-2 text-xs cursor-pointer interactive-field p-1 rounded" onclick="showDef('Use as Sub Component')"><input type="checkbox" disabled> <span>Sub Comp.</span></label>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Definition Box (Sticky Bottom) -->
+                        <div id="def-box" class="bg-[#4A403A] text-white p-4 rounded-lg shadow-lg transform transition-all duration-300 border-l-4 border-[#D97706]">
+                            <div class="flex items-center space-x-2 mb-1">
+                                <span class="text-[#D97706] text-lg">💡</span>
+                                <span class="font-bold text-[#D97706] uppercase tracking-wider text-xs" id="def-title">คำอธิบายฟิลด์ข้อมูล</span>
+                            </div>
+                            <p class="text-sm text-gray-200 pl-7" id="def-content">คลิกที่ช่องข้อมูลด้านบนเพื่อดูความหมายที่นี่...</p>
+                        </div>
+
+                        ${renderNavButtons()}
+                    </div>
+                `;
+            } else if (step.id === 'inventory') {
+                html += `
+                    <div class="space-y-4 animate-fade-in">
+                        <div class="bg-white p-4 rounded-lg border border-gray-200 mb-4 shadow-sm">
+                            <div class="flex justify-between items-center mb-4 border-b pb-2">
+                                <h3 class="font-bold text-[#4A403A]">Inventory Simulation (จำลองสถานการณ์)</h3>
+                                <span class="text-xs bg-orange-100 text-orange-800 px-2 py-1 rounded">Interactive Demo</span>
+                            </div>
+                            
+                            <div class="grid grid-cols-1 md:grid-cols-4 gap-4 mb-6 text-sm bg-gray-50 p-4 rounded-lg">
+                                <div class="flex flex-col">
+                                    <label class="text-gray-500 text-xs font-bold mb-1">Max Stock (สูงสุด)</label>
+                                    <input type="number" id="sim-max" value="${simStock}" onchange="updateSimParams()" class="border border-gray-300 rounded p-2 w-full focus:ring-2 focus:ring-orange-200 outline-none">
+                                </div>
+                                <div class="flex flex-col">
+                                    <label class="text-[#D97706] text-xs font-bold mb-1">Reorder Level (จุดสั่งซ้ำ)</label>
+                                    <input type="number" id="sim-reorder" value="${simReorder}" onchange="updateSimParams()" class="border-2 border-[#D97706] rounded p-2 w-full font-bold text-[#D97706] bg-white">
+                                </div>
+                                <div class="flex flex-col">
+                                    <label class="text-red-600 text-xs font-bold mb-1">Min Stock (ต่ำสุด)</label>
+                                    <input type="number" id="sim-min" value="${simMin}" onchange="updateSimParams()" class="border-2 border-red-200 rounded p-2 w-full text-red-600 bg-white">
+                                </div>
+                                <div class="flex flex-col">
+                                    <label class="text-gray-500 text-xs font-bold mb-1">อัตราการใช้ (ต่อวัน)</label>
+                                    <div class="flex items-center space-x-2">
+                                        <input type="range" id="sim-consumption" min="0.5" max="5" step="0.5" value="${simConsumption}" oninput="updateSimParams(); document.getElementById('cons-val').innerText = this.value" class="w-full accent-[#4A403A]">
+                                        <span id="cons-val" class="text-xs font-mono bg-gray-200 px-1 rounded">${simConsumption}</span>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Chart Container: Mandatory Constraints Applied -->
+                            <div class="chart-container bg-white border border-gray-100 rounded-lg p-2">
+                                <canvas id="inventoryCanvas"></canvas>
+                            </div>
+                        </div>
+
+                        <!-- Location Warning Box -->
+                        <div class="bg-blue-50 p-4 rounded-lg text-sm border-l-4 border-blue-500 flex items-start space-x-3">
+                            <div class="text-blue-500 text-xl">ℹ️</div>
+                            <div>
+                                <h4 class="font-bold text-blue-800 mb-1">ขั้นตอนสำคัญ: Location Details</h4>
+                                <p class="text-blue-700">
+                                    หลังจากใส่ Total Stock แล้ว คุณ <strong>ต้อง</strong> กดปุ่ม <span class="bg-white border px-1 rounded font-mono text-xs">Connect</span> ด้านล่างของหน้าจอเพื่อระบุห้องเก็บของ (เช่น <em>Fore Peak Store Room</em>) มิฉะนั้นระบบจะแจ้งเตือน Error
+                                </p>
+                            </div>
+                        </div>
+
+                        ${renderNavButtons()}
+                    </div>
+                `;
+            } else if (step.id === 'finish') {
+                html += `
+                    <div class="text-center space-y-8 pt-10 animate-fade-in max-w-2xl mx-auto">
+                        <div class="inline-flex items-center justify-center w-20 h-20 rounded-full bg-green-100 text-green-600 text-4xl mb-2 shadow-sm">
+                            🎉
+                        </div>
+                        
+                        <div>
+                            <h2 class="text-3xl font-bold text-gray-800 mb-2">สร้างรายการสำเร็จ!</h2>
+                            <p class="text-gray-500">คุณได้เรียนรู้กระบวนการสร้าง Bonded Store Item ครบถ้วนแล้ว</p>
+                        </div>
+                        
+                        <div class="bg-white p-6 rounded-xl border border-gray-200 text-left shadow-sm">
+                            <h4 class="font-bold text-[#4A403A] mb-4 border-b pb-2 flex items-center">
+                                <span class="bg-[#4A403A] text-white w-6 h-6 rounded-full flex items-center justify-center text-xs mr-2">✓</span>
+                                สรุปประเด็นสำคัญ
+                            </h4>
+                            <ul class="space-y-3 text-sm text-gray-700">
+                                <li class="flex items-start">
+                                    <span class="text-[#D97706] mr-2 font-bold">•</span> 
+                                    <span><strong>Category Selection:</strong> มีผลต่อการจัดการบัญชีและสต็อกมากที่สุด</span>
+                                </li>
+                                <li class="flex items-start">
+                                    <span class="text-[#D97706] mr-2 font-bold">•</span> 
+                                    <span><strong>Connections:</strong> ช่วยให้การค้นหาอะไหล่ในอนาคตง่ายขึ้นผ่านโครงสร้างเรือ</span>
+                                </li>
+                                <li class="flex items-start">
+                                    <span class="text-[#D97706] mr-2 font-bold">•</span> 
+                                    <span><strong>Reorder Logic:</strong> การตั้งค่า Min/Max ที่ถูกต้องจะช่วยให้ระบบเตือนการสั่งซื้อได้แม่นยำ</span>
+                                </li>
+                            </ul>
+                        </div>
+
+                        <div class="bg-gray-100 p-4 rounded-lg text-xs text-gray-500">
+                            <strong>Note:</strong> หากต้องการฟีเจอร์ "Stock Account" (บัญชีสต็อก) เพิ่มเติม จะต้องติดต่อ BASS Support เพื่อเปิดใช้งานการตั้งค่า Database
+                        </div>
+
+                        <div class="pt-4">
+                            <button onclick="goToStep(0)" class="text-[#D97706] font-bold hover:text-[#B45309] hover:underline transition-all">
+                                ↺ เริ่มต้นใหม่อีกครั้ง
+                            </button>
+                        </div>
+                    </div>
+                `;
+            }
+
+            contentArea.innerHTML = html;
+            
+            // Post-render actions
+            if (step.id === 'inventory') {
+                setTimeout(initChart, 100); // Slight delay to ensure DOM is ready
+            }
+        }
+
+        // --- INTERACTION LOGIC ---
+
+        function goToStep(index) {
+            currentStepIndex = index;
+            renderNav();
+            renderContent();
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+
+        function nextStep() {
+            if (currentStepIndex < steps.length - 1) {
+                goToStep(currentStepIndex + 1);
+            }
+        }
+
+        function prevStep() {
+            if (currentStepIndex > 0) {
+                goToStep(currentStepIndex - 1);
+            }
+        }
+
+        function renderNavButtons() {
+            return `
+                <div class="flex justify-between mt-8 pt-4 border-t border-gray-100">
+                    <button onclick="prevStep()" class="text-gray-500 hover:text-gray-800 font-medium px-4 py-2 rounded hover:bg-gray-100 transition-colors">
+                        ⬅ ย้อนกลับ
+                    </button>
+                    <button onclick="nextStep()" class="bg-[#4A403A] text-white px-6 py-2 rounded-lg hover:bg-opacity-90 shadow-md transition-transform hover:scale-105 flex items-center">
+                        <span>ถัดไป</span>
+                        <span class="ml-2">➡</span>
+                    </button>
+                </div>
+            `;
+        }
+
+        function showDefinition(fieldTitle, customText = null) {
+            const explanationDiv = document.getElementById('field-explanation');
+            let content = customText;
+            
+            if (!content && fieldDefinitions[fieldTitle]) {
+                content = fieldDefinitions[fieldTitle];
+            } else if (!content) {
+                content = "คลิกที่ช่องต่างๆ เพื่อดูคำอธิบาย";
+            }
+
+            explanationDiv.innerHTML = `<strong class="text-[#D97706] block mb-1">${fieldTitle}</strong> ${content}`;
+            explanationDiv.classList.remove('hidden');
+        }
+
+        function showDef(fieldKey) {
+            const defTitle = document.getElementById('def-title');
+            const defContent = document.getElementById('def-content');
+            
+            // Highlight active field
+            document.querySelectorAll('.interactive-field').forEach(el => el.classList.remove('active'));
+            if(event.target.classList.contains('interactive-field')) {
+                event.target.classList.add('active');
+            } else {
+                event.target.closest('.interactive-field')?.classList.add('active');
+            }
+
+            if (fieldDefinitions[fieldKey]) {
+                defTitle.innerText = fieldKey;
+                defContent.innerText = fieldDefinitions[fieldKey];
+            } else {
+                defTitle.innerText = fieldKey;
+                defContent.innerText = "ยังไม่มีข้อมูลคำอธิบายสำหรับฟิลด์นี้";
+            }
+        }
+
+        // --- CHART LOGIC (INVENTORY SIMULATION) ---
+
+        function updateSimParams() {
+            simStock = parseFloat(document.getElementById('sim-max').value) || 30;
+            simReorder = parseFloat(document.getElementById('sim-reorder').value) || 10;
+            simMin = parseFloat(document.getElementById('sim-min').value) || 5;
+            simConsumption = parseFloat(document.getElementById('sim-consumption').value) || 1;
+            
+            if (inventoryChart) {
+                inventoryChart.destroy();
+            }
+            initChart();
+        }
+
+        function initChart() {
+            const ctx = document.getElementById('inventoryCanvas');
+            if(!ctx) return;
+
+            // Generate Data
+            const labels = [];
+            const dataStock = [];
+            let currentStock = simStock;
+            let day = 1;
+
+            // Simulate 30 days or until stock runs out
+            while (day <= 30) {
+                labels.push(`Day ${day}`);
+                // Simple consumption logic
+                let val = Math.max(0, currentStock - (simConsumption * (day - 1)));
+                dataStock.push(val.toFixed(1));
+                day++;
+            }
+
+            // Annotation Lines Data arrays
+            const reorderLine = new Array(labels.length).fill(simReorder);
+            const minLine = new Array(labels.length).fill(simMin);
+
+            inventoryChart = new Chart(ctx, {
+                type: 'line',
+                data: {
+                    labels: labels,
+                    datasets: [
+                        {
+                            label: 'ระดับสต็อก (Current Stock)',
+                            data: dataStock,
+                            borderColor: '#4A403A',
+                            backgroundColor: 'rgba(74, 64, 58, 0.1)',
+                            borderWidth: 3,
+                            tension: 0.3,
+                            fill: true,
+                            pointRadius: 2
+                        },
+                        {
+                            label: 'จุดสั่งซ้ำ (Reorder Point)',
+                            data: reorderLine,
+                            borderColor: '#D97706',
+                            borderWidth: 2,
+                            borderDash: [5, 5],
+                            pointRadius: 0,
+                            pointHoverRadius: 0
+                        },
+                        {
+                            label: 'ระดับต่ำสุด (Min Level)',
+                            data: minLine,
+                            borderColor: '#EF4444',
+                            borderWidth: 2,
+                            borderDash: [2, 2],
+                            pointRadius: 0,
+                            pointHoverRadius: 0
+                        }
+                    ]
+                },
+                options: {
+                    responsive: true,
+                    maintainAspectRatio: false, // Critical for Tailwind container responsiveness
+                    interaction: {
+                        mode: 'index',
+                        intersect: false,
+                    },
+                    plugins: {
+                        tooltip: {
+                            backgroundColor: 'rgba(255, 255, 255, 0.95)',
+                            titleColor: '#4A403A',
+                            bodyColor: '#4A403A',
+                            borderColor: '#e5e7eb',
+                            borderWidth: 1,
+                            callbacks: {
+                                footer: function(tooltipItems) {
+                                    const val = tooltipItems[0].parsed.y;
+                                    if (val <= simMin) return "⚠️ STOCK CRITICAL! ของขาด";
+                                    if (val <= simReorder) return "🔔 สร้างใบสั่งซื้อ (Reorder)";
+                                    return "✅ สถานะปกติ";
+                                }
+                            }
+                        },
+                        legend: {
+                            position: 'top',
+                            labels: { usePointStyle: true, font: { family: 'Sarabun' } }
+                        },
+                    },
+                    scales: {
+                        y: {
+                            beginAtZero: true,
+                            title: { display: true, text: 'จำนวน (Units)' },
+                            grid: { color: '#f3f4f6' }
+                        },
+                        x: {
+                            grid: { display: false }
+                        }
+                    }
+                }
+            });
+        }
+
+        // --- INIT ---
+        renderNav();
+        renderContent();
+
+    </script>
+
+</body></html>
